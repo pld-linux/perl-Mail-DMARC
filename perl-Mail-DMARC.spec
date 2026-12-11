@@ -6,13 +6,13 @@
 %define		pnam	DMARC
 Summary:	Mail::DMARC - Perl implementation of DMARC
 Name:		perl-Mail-DMARC
-Version:	1.20240314
+Version:	2.20261110
 Release:	1
 # same as perl
 License:	GPL v1+ or Artistic
 Group:		Development/Languages/Perl
-Source0:	http://www.cpan.org/modules/by-module/Mail/%{pdir}-%{pnam}-%{version}.tar.gz
-# Source0-md5:	ecd5055af5262b65872b47ab86956fb9
+Source0:	http://www.cpan.org/modules/by-module/Mail/MSIMERSON/%{pdir}-%{pnam}-%{version}.tar.gz
+# Source0-md5:	07830f11128d9ab135819b5a0f1075ef
 URL:		https://metacpan.org/release/Mail-DMARC
 BuildRequires:	perl-Module-Build
 BuildRequires:	perl-devel >= 1:5.8.0
